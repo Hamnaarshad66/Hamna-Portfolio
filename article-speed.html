@@ -3,12 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>5 Reasons Your Website is Slow &amp; How to Fix It - Hamna Arshad Blog</title>
-    <meta name="description" content="Learn the top 5 reasons why websites load slowly and how to fix them to improve Core Web Vitals, Google rankings, and user conversions.">
-    <meta name="keywords" content="Website Speed Optimization, Fix Slow Website, PageSpeed Insights, Core Web Vitals, WordPress Speed, Web Developer, Hamna Arshad">
+    <title>5 Reasons Your Website is Slow & How to Fix It - Hamna Arshad Blog</title>
+    <meta name="description" content="Learn the top 5 reasons why websites load slowly and how to fix them.">
+    <meta name="keywords" content="Website Speed Optimization, Core Web Vitals, Hamna Arshad">
     <meta name="author" content="Hamna Arshad">
-    
+
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://hamnaarshad66.github.io/Hamna-Portfolio/article-speed.html">
     <meta property="og:title" content="5 Reasons Your Website is Slow (And How to Fix It)">
@@ -19,50 +18,22 @@
     <link rel="icon" href="images/favicon.png" type="image/png" sizes="48x48">
     <link rel="apple-touch-icon" href="images/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "headline": "5 Reasons Your Website is Slow (And How to Fix It)",
-      "image": "https://hamnaarshad66.github.io/Hamna-Portfolio/images/Speed.jpg",
-      "author": {
-        "@type": "Person",
-        "name": "Hamna Arshad"
-      },
-      "publisher": {
-        "@type": "Person",
-        "name": "Hamna Arshad"
-      },
-      "datePublished": "2025-11-05",
-      "description": "A practical guide on diagnosing and fixing slow website performance issues."
-    }
+    {"@context":"https://schema.org","@type":"BlogPosting","headline":"5 Reasons Your Website is Slow (And How to Fix It)","author":{"@type":"Person","name":"Hamna Arshad"}}
     </script>
 </head>
-<body class="light-mode">
-
+<body>
     <div id="particles-js"></div>
-
     <div id="preloader">
         <div class="loader-content">
             <div class="spinner"></div>
             <p>Loading Insights...</p>
         </div>
     </div>
-
     <div id="scroll-progress"></div>
-
-    <div id="theme-toggle" title="Switch Light / Dark Mode">
-        <i class="fa-solid fa-moon"></i>
-    </div>
 
     <header class="header">
         <a href="index.html" class="logo">Hamna<span>.</span></a>
-        
-        <div class="menu-icon" id="menu-icon">
-            <i class="fa-solid fa-bars"></i>
-        </div>
-
         <nav class="navbar">
             <a href="index.html">Home</a>
             <a href="index.html#about">About</a>
@@ -72,12 +43,20 @@
             <a href="blog.html" class="active">Blog</a>
             <a href="index.html#contact" class="btn-hire">Hire Me</a>
         </nav>
+        <div class="header-actions">
+            <button type="button" id="theme-toggle" title="Switch Light / Dark Mode" aria-label="Switch Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button type="button" class="menu-icon" id="menu-icon" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
     </header>
 
-    <section class="article-section show-animate" style="padding-top: 120px;">
+    
+    <section class="article-section">
         <div class="article-container">
             <a href="blog.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Insights</a>
-
             <div class="article-header">
                 <span class="category-tag">Web Development</span>
                 <h1>5 Reasons Your Website is Slow (And How to Fix It)</h1>
@@ -86,42 +65,29 @@
                     <span><i class="fa-regular fa-user"></i> By Hamna Arshad</span>
                 </div>
             </div>
-
             <div class="article-body">
                 <p class="lead">Nobody likes waiting for a slow page. If your site takes more than 3 seconds to load, visitors bounce—hurting both your Google rankings and conversions.</p>
-
-                <div class="article-image" style="margin: 40px 0;">
+                <div class="article-image">
                     <img src="images/Speed.jpg" alt="Website Speed Optimization and Performance">
                 </div>
-
                 <p>Here are the 5 most common bottlenecks that slow down websites and how to fix them.</p>
-
                 <h2>1. Uncompressed, Oversized Images</h2>
-                <p>Uploading raw high-resolution images directly to a page dramatically increases download time on mobile networks.</p>
-                <p><strong>The Fix:</strong> Resize images to their display dimensions, compress them, and serve modern formats like <em>WebP</em>.</p>
-
+                <p>Uploading raw high-resolution images directly to a page dramatically increases download time on mobile networks. Resize images to their display dimensions, compress them, and serve modern formats like <em>WebP</em>.</p>
                 <h2>2. Underpowered Shared Hosting</h2>
                 <p>Overcrowded budget hosting servers suffer from slow Time to First Byte (TTFB) during traffic spikes.</p>
-                
-                <blockquote>
-                    "Fast frontend code still relies on responsive server infrastructure—quality hosting is the foundation of Core Web Vitals."
-                </blockquote>
-
+                <blockquote>"Fast frontend code still relies on responsive server infrastructure—quality hosting is the foundation of Core Web Vitals."</blockquote>
                 <h2>3. Heavy, Unused WordPress Plugins</h2>
                 <p>Every extra plugin injects additional CSS and JavaScript files into your pages. Audit your plugin list regularly and remove anything redundant.</p>
-
                 <h2>4. Missing Page &amp; Browser Caching</h2>
-                <p>Without caching, the server has to regenerate pages dynamically on every visit.</p>
-                <p><strong>The Fix:</strong> Configure page caching and browser cache headers using tools like <em>LiteSpeed Cache</em> or <em>WP Rocket</em>.</p>
-
+                <p>Without caching, the server has to regenerate pages dynamically on every visit. Configure page caching and browser cache headers using tools like <em>LiteSpeed Cache</em> or <em>WP Rocket</em>.</p>
                 <h2>5. Unminified CSS and Render-Blocking Scripts</h2>
                 <p>Large, unminified stylesheets delay First Contentful Paint (FCP). Minifying assets and deferring non-critical scripts makes pages feel instant.</p>
-
                 <h3>Conclusion</h3>
                 <p>A fast website improves user retention, boosts SEO performance, and builds immediate trust with visitors. Need help optimizing your site's Core Web Vitals? <a href="index.html#contact" style="color: var(--main-color); font-weight: 600;">Get in touch here</a>.</p>
             </div>
         </div>
     </section>
+
 
     <a href="https://wa.me/923176128583?text=Hi%20Hamna%2C%20I%20read%20your%20blog%20and%20would%20like%20to%20connect!" target="_blank" class="whatsapp-btn" aria-label="Chat with Hamna on WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
@@ -132,7 +98,7 @@
             <div class="footer-col">
                 <a href="index.html" class="footer-logo">Hamna<span>.</span></a>
                 <p class="footer-desc">
-                    Helping businesses grow with modern WordPress development, frontend engineering, and data-driven SEO strategies.
+                    Computer Science undergraduate and Web Developer building responsive WordPress, WooCommerce, and SEO-driven digital experiences.
                 </p>
                 <div class="social-links">
                     <a href="https://www.linkedin.com/in/hamna-arshad-995581302" target="_blank" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -163,9 +129,9 @@
             </div>
             <div class="footer-col">
                 <h3>Stay Connected</h3>
-                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Hamna Arshad\'s updates!'); this.reset();">
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Hamna Arshad's updates!'); this.reset();">
                     <input type="email" placeholder="Enter your email" required>
-                    <button type="submit" aria-label="Subscribe to Newsletter">
+                    <button type="submit" aria-label="Subscribe">
                         <i class="fa-solid fa-paper-plane"></i>
                     </button>
                 </form>
