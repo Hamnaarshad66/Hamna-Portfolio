@@ -141,24 +141,59 @@
             </div>
 
             <div class="hero-visual">
-                <div class="code-window">
-                    <div class="code-window-header">
+                <div class="showcase-card">
+                    <div class="showcase-topbar">
                         <div class="window-dots">
                             <span></span><span></span><span></span>
                         </div>
-                        <span class="window-title">hamna.profile.js</span>
+                        <div class="showcase-url" id="showcase-url">
+                            <i class="fa-solid fa-lock"></i>
+                            <span>smart-community-sandy.vercel.app</span>
+                        </div>
+                        <a href="https://smart-community-sandy.vercel.app/" target="_blank" class="showcase-ext" id="showcase-ext" aria-label="Open Live Project" title="Open Live Site">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
                     </div>
-                    <pre class="code-window-body"><code><span class="c-kw">const</span> <span class="c-var">developer</span> = {
-  <span class="c-prop">name</span>: <span class="c-str">"Hamna Arshad"</span>,
-  <span class="c-prop">role</span>: <span class="c-str">"Web Developer &amp; Co-Founder"</span>,
-  <span class="c-prop">agency</span>: <span class="c-str">"itdigitalsol.tech"</span>,
-  <span class="c-prop">education</span>: <span class="c-str">"BSCS @ Superior University"</span>,
-  <span class="c-prop">stack</span>: [
-    <span class="c-str">"WordPress"</span>, <span class="c-str">"WooCommerce"</span>,
-    <span class="c-str">"HTML5/CSS3"</span>, <span class="c-str">"JavaScript"</span>, <span class="c-str">"SEO"</span>
-  ],
-  <span class="c-prop">openToRoles</span>: <span class="c-num">true</span>
-};</code></pre>
+
+                    <div class="showcase-tabs" role="tablist" aria-label="Featured Live Projects">
+                        <button type="button" class="showcase-tab active"
+                            data-img="images/project4.jpg"
+                            data-title="Milaap — Smart Community"
+                            data-sub="Civic &amp; Social Impact Web Platform"
+                            data-url="smart-community-sandy.vercel.app"
+                            data-href="https://smart-community-sandy.vercel.app/">
+                            Milaap App
+                        </button>
+                        <button type="button" class="showcase-tab"
+                            data-img="images/project5.jpg"
+                            data-title="IT Digital Solution"
+                            data-sub="Web Development &amp; Digital Growth Agency"
+                            data-url="itdigitalsol.tech"
+                            data-href="https://itdigitalsol.tech">
+                            Agency Site
+                        </button>
+                        <button type="button" class="showcase-tab"
+                            data-img="images/project1.jpg"
+                            data-title="Taj Mahal Express"
+                            data-sub="Full-Stack WooCommerce Grocery Store"
+                            data-url="tajmahalexpress.com"
+                            data-href="https://tajmahalexpress.com/">
+                            E-Commerce
+                        </button>
+                    </div>
+
+                    <div class="showcase-preview">
+                        <img src="images/project4.jpg" alt="Featured Project Preview" id="showcase-img">
+                        <div class="showcase-caption">
+                            <div>
+                                <strong id="showcase-title">Milaap — Smart Community</strong>
+                                <span id="showcase-sub">Civic &amp; Social Impact Web Platform</span>
+                            </div>
+                            <a href="https://smart-community-sandy.vercel.app/" target="_blank" class="showcase-visit-btn" id="showcase-visit">
+                                Live <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="hero-float-badges">
@@ -170,10 +205,10 @@
                         </div>
                     </div>
                     <div class="float-metric">
-                        <div class="float-metric-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                        <div class="float-metric-icon"><i class="fa-solid fa-layer-group"></i></div>
                         <div>
-                            <strong>E-Commerce &amp; Web</strong>
-                            <span>Turnkey Storefronts</span>
+                            <strong>Full-Stack Web</strong>
+                            <span>WordPress &bull; Frontend UI</span>
                         </div>
                     </div>
                 </div>

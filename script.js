@@ -314,4 +314,54 @@ document.addEventListener('DOMContentLoaded', () => {
             retina_detect: true
         });
     }
+
+    /* 12. Hero Interactive Live Project Showcase */
+    const showcaseTabs = document.querySelectorAll('.showcase-tab');
+    const showcaseImg = document.getElementById('showcase-img');
+    const showcaseTitle = document.getElementById('showcase-title');
+    const showcaseSub = document.getElementById('showcase-sub');
+    const showcaseUrl = document.getElementById('showcase-url');
+    const showcaseExt = document.getElementById('showcase-ext');
+    const showcaseVisit = document.getElementById('showcase-visit');
+
+    if (showcaseTabs.length && showcaseImg) {
+        let currentSlide = 0;
+        let autoTimer = null;
+
+        const activateTab = (idx) => {
+            const tab = showcaseTabs[idx];
+            if (!tab) return;
+            showcaseTabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+
+            showcaseImg.style.opacity = '0.35';
+            setTimeout(() => {
+                showcaseImg.src = tab.getAttribute('data-img') || 'images/project4.jpg';
+                showcaseImg.style.opacity = '1';
+            }, 140);
+
+            if (showcaseTitle) showcaseTitle.textContent = tab.getAttribute('data-title') || '';
+            if (showcaseSub) showcaseSub.textContent = tab.getAttribute('data-sub') || '';
+            if (showcaseUrl) {
+                const span = showcaseUrl.querySelector('span');
+                if (span) span.textContent = tab.getAttribute('data-url') || '';
+            }
+            const href = tab.getAttribute('data-href') || '#portfolio';
+            if (showcaseExt) showcaseExt.href = href;
+            if (showcaseVisit) showcaseVisit.href = href;
+            currentSlide = idx;
+        };
+
+        showcaseTabs.forEach((tab, idx) => {
+            tab.addEventListener('click', () => {
+                activateTab(idx);
+                if (autoTimer) clearInterval(autoTimer);
+            });
+        });
+
+        autoTimer = setInterval(() => {
+            const next = (currentSlide + 1) % showcaseTabs.length;
+            activateTab(next);
+        }, 4500);
+    }
 });
